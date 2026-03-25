@@ -1,0 +1,51 @@
+# .claudeignore — Raw Essentials Project
+# Excludes files/folders from Claude's context window
+# Place this file in the project root
+
+# Node.js
+node_modules/
+dist/
+build/
+.next/
+coverage/
+
+# Lock files (large, no value to Claude)
+package-lock.json
+yarn.lock
+pnpm-lock.yaml
+
+# Environment & secrets (NEVER in context)
+.env
+.env.*
+.env.local
+.env.production
+
+# Logs
+*.log
+logs/
+
+# IDE & OS
+.DS_Store
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Blockchain build artifacts (auto-generated, large)
+artifacts/
+cache/
+typechain-types/
+deployments/
+
+# Test coverage reports
+lcov-report/
+.nyc_output/
+
+# Documentation that Claude doesn't need during coding
+docs/diagrams/
+*.pdf
+
+# Large data files
+*.csv
+*.jsonl
+*.parquet
